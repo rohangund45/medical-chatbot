@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Ignore README (keep local, don't push)
+README.md
+
+# FAISS temporary files
+vectorstore/db_faiss/*.lock
+
+# OS files
+.DS_Store
+Thumbs.db
